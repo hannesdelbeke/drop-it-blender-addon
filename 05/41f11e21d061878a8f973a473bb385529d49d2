@@ -1,0 +1,19 @@
+drop_it/__init__.py
+  s_de5460aed222d8::t_f1b8ebc101b691 226-227,352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0541f11e21d061878a8f973a473bb385529d49d2",
+  "prompts": {},
+  "sessions": {
+    "s_de5460aed222d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "daaac0bc-13e2-49ae-a31d-a7444e9cf741",
+        "model": "unknown"
+      },
+      "human_author": "Hannes Delbeke <3758308+hannesdelbeke@users.noreply.github.com>"
+    }
+  }
+}
