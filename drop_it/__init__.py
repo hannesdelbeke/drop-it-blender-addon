@@ -223,7 +223,8 @@ class DROPIT_OT_drop_it(bpy.types.Operator):
                 view_layer.update()
 
                 # GET LOWEST VERTICES OR ORIGIN
-                if self.drop_by == "lw_vertex":
+                # empties and meshes without vertices only have an origin
+                if self.drop_by == "lw_vertex" and obj.type == 'MESH' and obj.data.vertices:
                     # DROP BY LOWEST VERTEX
                     lowest_verts = get_lowest_verts(obj)
                 else:
@@ -348,7 +349,7 @@ def get_lowest_verts(obj):
 
     co_z_all = co_world[:, 2]
     co_z_min = co_z_all.min()
-    co_z_all_idx = numpy.where(co_world == co_z_min)
+    co_z_all_idx = numpy.where(co_z_all == co_z_min)
     co_low_all = co_world[co_z_all_idx[0]]
 
     # RETURN LOWEST Z LOC
